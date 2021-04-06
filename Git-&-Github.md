@@ -25,7 +25,7 @@ Na die installatie krijg je nog een stukje feedback en kun je een account linken
 Dan ben je klaar om te werken met Git!
 
 # Werken met Git
-## repo aanmaken
+## Repo aanmaken
 Via de terminal kun je een repo aan maken. Hieronder staan de stappen voor het aanmaken van een repo.
 
 Stap 1: een plek kiezen voor je repo
