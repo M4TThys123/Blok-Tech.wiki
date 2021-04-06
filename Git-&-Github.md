@@ -71,6 +71,8 @@ Stap 5: pushen naar de repo
 
 Stap 6: Wachtwoord invullen (alleen de eerste keer)
 
+![img comitten](https://github.com/M4TThys123/Blok-Tech/blob/main/public/images/Schermafbeelding%202021-04-06%20om%2012.54.20.png)
+
 zo kun je succesvoll pushen naar GitHub!
 
 
