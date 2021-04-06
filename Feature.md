@@ -1,18 +1,13 @@
+Met mijn feacher krijg je als werkzoekende advertenties te zien van banen. (zie afbeeldingen hieronder) 
 
-Ik ga een formulier maken waarbij ik het profiel van een gebruiker kan updaten aanpassen in de database. Ik wil beginnen met naam en leeftijd en als dat lukt wil ik de favorieten films kunnen toevoegen en verwijder.
-
-Pagina 1 Profiel pagina
-
-Pagina 2 Profiel aanpassen
 Stap 1
+Like of dislike een afvertentie.
 
-Update naam en leeftijd in de database.
 Stap 2
+Als je klaar bent met swipen kun je via de nav (onderaan in je beeld), navigeren naar de chats.
 
-Films toevoegen database.
-Stap 3
-
-Verwijder films uit database.
+Stap 3 (afb 2)
+Op deze pagina zie je een overzicht van alle job matches die je al hebt. Je kunt op deze pagina 2 acties verichten. Actie 1: je kunt banen verwijderen uit je chat. Actie 2: je kunt op de chat knop drukken, dan wordt je verwijst naar een chatpagina en kun je je toekomstige werkgever een berichtje sturen.
 
 <img src="https://github.com/M4TThys123/Blok-Tech/blob/main/public/images/afb1.png" alt="afb1 wireflow" width="350">
 
